@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# IntelliJ IDEA project files (contain local machine paths/usernames)
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Test output / reports / screenshots (regenerated on each run)
+test-output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
